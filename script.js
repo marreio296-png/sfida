@@ -639,7 +639,14 @@ function createParticipantCard(person) {
     });
   }
   if (Array.isArray(person.details)) {
-    person.details.forEach((detail) => addSpecification(detail.label, detail.value));
+    person.details.forEach((detail) => {
+      const label = detail.label === "Scarpe"
+        ? "Tette"
+        : detail.label === "Occhiali"
+          ? "Culo"
+          : detail.label;
+      addSpecification(label, detail.value);
+    });
   }
   specifications.append(specificationsSummary, specificationList);
   details.append(name, outcome, specifications);
