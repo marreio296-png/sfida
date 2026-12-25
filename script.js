@@ -630,8 +630,8 @@ function createParticipantCard(person) {
   addSpecification("Esito", person.palo === "No" ? "Riuscito" : person.palo === "Sì" ? "Palo" : "Non registrato");
   addSpecification("Età", person.age ? `${person.age} anni` : "");
   addSpecification("Capelli", person.hairColor);
-  addSpecification("Scarpe", person.shoeRating ? `${person.shoeRating}/5` : "");
-  addSpecification("Occhiali", person.glassesRating ? `${person.glassesRating}/5` : "");
+  addSpecification("Tette", person.shoeRating ? `${person.shoeRating}/5` : "");
+  addSpecification("Culo", person.glassesRating ? `${person.glassesRating}/5` : "");
   addSpecification("Impressione generale", person.finalRating ? `${person.finalRating}/5` : "");
   if (Array.isArray(person.evaluations)) {
     person.evaluations.forEach(({ name: evaluator, rating }) => {

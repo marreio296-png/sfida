@@ -110,8 +110,8 @@ function render() {
         profile ? `Partecipante: ${profile.name}` : "Partecipante non trovato",
         person.hairColor ? `Capelli: ${person.hairColor}` : "",
         person.age ? `Età: ${person.age}` : "",
-        person.shoeRating ? `Scarpe: ${person.shoeRating}/5` : "",
-        person.glassesRating ? `Occhiali: ${person.glassesRating}/5` : "",
+        person.shoeRating ? `Tette: ${person.shoeRating}/5` : "",
+        person.glassesRating ? `Culo: ${person.glassesRating}/5` : "",
         person.finalRating ? `Impressione generale: ${person.finalRating}/5` : "",
         Array.isArray(person.evaluations) && person.evaluations.length
           ? `Valutazioni: ${person.evaluations.map(({ name, rating }) => `${name} ${rating}/5`).join(", ")}`
